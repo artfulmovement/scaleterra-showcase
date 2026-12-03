@@ -4,7 +4,7 @@ A multi-tenant platform that finds where small restaurants and shops lose margin
 
 ![Scaleterra site hero](assets/scaleterra-site-hero-1280.jpg)
 
-Public site: [scaleterra.ai](https://www.scaleterra.ai). Built with a small founding team.
+Public site: [scaleterra.ai](https://www.scaleterra.ai).
 The source code is private. This repo shows what it does and how it works.
 
 ## The problem
